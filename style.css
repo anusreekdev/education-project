@@ -1,0 +1,300 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+nav{
+    height: 60px;
+    background-color: rgb(6, 6, 91);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+nav h3{
+    margin-top: 15px;
+    margin-left: 150px;
+    font-size: 24px;
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    margin-top: 20px;
+}
+.navbtn{
+    height: 35px;
+    width: 100px;
+    margin-top: 10px;
+    margin-right: 120px;
+    background-color: goldenrod;
+    cursor: pointer;
+    border-radius: 10px;
+}
+nav li:hover{
+    text-decoration: underline;
+}
+
+
+.sec1{
+    height: 100vh;
+    background-image: url(./assets/photo_2026-06-02_20-00-44.jpg);
+   background-repeat: no-repeat;
+   background-size: cover;
+   
+}
+/* .sec1 h4,h1,p{
+    margin-left: 140px;
+
+} */
+.sec1 h4{
+   padding-top: 70px;
+   color: rgb(43, 92, 225);
+   margin-left: 160px;
+}
+.sec1 h1{
+    margin-top: 20px;
+     margin-left: 160px;
+}
+.sec1 p{
+    margin-top: 20px;
+     margin-left: 160px;
+     font-size: 20px;
+}
+.btn1{
+   height:40px;
+   width: 150px;
+   background-color: rgb(54, 54, 189);
+   color: white;
+   cursor: pointer;
+   border-radius: 10px;
+   margin-left: 160px;
+   border: none;
+   margin-top: 20px;
+}
+.btn2{
+    height: 40px;
+    width: 150px;
+    margin-left: 10px;
+    color: blue;
+    border-color: blue;
+    cursor: pointer;
+    border-radius: 10px;
+}
+.sec2{
+    height: 48vh;
+    
+}
+
+.feature{
+   margin-top: 20px;
+   color: rgb(21, 94, 196);
+   text-align: center;
+}
+.sec2 h2{
+    margin-top: 10px;
+    text-align: center;
+}
+.card1{
+    width: 300px;
+    border: 2px solid black;
+    border: none;
+     box-shadow: 1px 1px 1px 1px rgb(234, 226, 226);
+    border-radius: 10px;
+}
+.card1 h3{
+    margin-top: 20px;
+}
+.card1 p{
+    margin-top: 10px;
+}
+.card2{
+    width: 300px;
+    border: 2px solid black;
+     box-shadow: 1px 1px 1px 1px rgb(234, 226, 226);
+    border-radius: 10px;
+     border: none;
+}
+.card2 h3{
+    margin-top: 20px;
+}
+.card2 p{
+    margin-top: 10px;
+}
+.card3{
+    width: 300px;
+    border: 2px solid black;
+    box-shadow: 1px 1px 1px 1px rgb(234, 226, 226);
+    border-radius: 10px;
+     border: none;
+}
+.card3 h3{
+    margin-top: 20px;
+}
+.card3 p{
+    margin-top: 10px;
+}
+.card4{
+    width: 300px;
+    border: 2px solid black;
+    box-shadow: 1px 1px 1px 1px rgb(234, 226, 226);
+    border-radius: 10px;
+     border: none;
+}
+.card4 h3{
+    margin-top: 20px;
+}
+.card4 p{
+    margin-top: 10px;
+}
+.cards{
+    display: flex;
+    justify-content: space-evenly;
+    height: 180px;
+    text-align: center;
+    margin-top: 30px;
+    
+}
+.edu{
+    /* width: 500px;
+    display: flex;
+    justify-content: center; */
+    color: blue;
+}
+.calen{
+    color: green;
+}
+.certifi{
+    color: yellow;
+}
+.community{
+    color: violet;
+}
+.sec3{
+    height: 35vh;
+    background-color: rgb(6, 6, 91);
+    color: white;
+}
+
+ .footss{
+    display: flex;
+    justify-content: space-evenly;
+    padding-top: 30px;
+ }
+ .foot1 p{
+    margin-top: 15px;
+ }
+ .foot1 h3{
+    text-align: center;
+ }
+ .foot2{
+    list-style: none;
+ }
+ .foot2 li{
+    margin-top: 15px;
+ }
+ .foot3{
+    list-style: none;
+ }
+ .foot3 li{
+    margin-top: 15px;
+ }
+ .foot4{
+    list-style: none;
+ }
+ .foot4 li{
+    margin-top: 15px;
+ }
+ .foot5{
+    list-style: none;
+ }
+ .foot5 h3{
+    text-align: center;
+ }
+ .foot5 p,input,button{
+    margin-top: 15px;
+ }
+ input{
+    background-color: rgb(6, 6, 91);
+    border: 1px solid grey;
+    border-radius: 5px;
+    height: 30px;
+    text-align: center;
+    color: white;
+ }
+ .footbtn{
+    height: 30px;
+    background-color: rgb(58, 58, 226);
+    width: 80px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+ }
+.edu{
+    margin-top: 20px;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(35, 110, 214);
+    border-radius: 50%;
+    align-items: center;
+}
+.calen{
+    margin-top: 20px;
+     height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(74, 215, 89);
+    border-radius: 50%;
+    align-items: center;
+}
+.certifi{
+    margin-top: 20px;
+     height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(199, 205, 28);
+    border-radius: 50%;
+    align-items: center;
+}
+.community{
+    margin-top: 20px;
+     height: 40px;
+    width: 40px;
+    display: flex;
+    justify-content: center;
+    background-color: rgb(175, 70, 216);
+    border-radius: 50%;
+    align-items: center;
+}
+.eduicon{
+    display: flex;
+    justify-content: center;    
+}
+.caleicon{
+    display: flex;
+    justify-content: center;
+}
+.certieicon{
+    display: flex;
+    justify-content: center;
+}
+.commuicon{
+    display: flex;
+    justify-content: center;
+}
+.icon{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 40px;
+    text-align: center;
+    margin-right: 70px;
+}
+footer p{
+    text-align: center;
+    margin-top: 2px;
+}
+.copyright{
+    border-top: 2px solid rgb(255, 243, 243);
+}
